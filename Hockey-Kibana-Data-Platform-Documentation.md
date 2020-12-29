@@ -1,4 +1,4 @@
-Pregame Stats: Hockey
+# Pregame Stats: Hockey
 
 This is a quick and dirty guide to using Kibana to interact with the hockey data we have thrown into it.
 
