@@ -2,6 +2,10 @@
 
 This is a quick and dirty guide to the Pregame Stats sports data platform and using Kibana to interact with the hockey data we have thrown into it.
 
+## Wait, What Even is This?
+
+We're building a sports data and analytics platform with the mission of removing the technical pain points of working with sports data and letting analysts get to finding useful signal as easily as possible.  For a more detailed overview of what we are and what we're making, see https://github.com/andrewparmet/pregame-docs/wiki/Pregame-Stats
+
 ## Discover the Data
 
 We current have four kinds of data stored in the platform:
