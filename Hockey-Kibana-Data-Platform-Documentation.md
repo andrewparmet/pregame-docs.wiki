@@ -114,3 +114,10 @@ As we note in the Dashboard docs, setting the event type controls breaks the abo
 Canvas is a cool thing that lets you build HTML pages that have segments auto-generated based on a data query (you can query either using KQL or SQL). We haven't done much with this yet, but we see it being pretty useful for generating game previews or postgame wraps.
 
 # Future Work
+
+Currently working to add the following stuff:
+* More data, including per-game stats for players and teams, advanced stats, and linking coaches to stats/events
+* Stats improvement, like adding relative danger and scoring situation to events.
+* Bug fixes, our line data right now has issues on events that stop play and need to be corrected
+* Getting Kibana's Maps view to work for hockey events, this will be superior to the heatmaps currently used
+* Setting up Kibana ML to enable easy leveraging of machine learning for making ~~gambling models~~ useful analysis
